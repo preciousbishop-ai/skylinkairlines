@@ -3,7 +3,7 @@ SKYLINK AIRLINES — STATIC WEBSITE
 Pages
 - index.html: homepage (the file Hostinger serves at the domain root)
 - about.html: company vision and current status
-- contact.html: enquiries page; official email is still a marked placeholder
+- contact.html: enquiries page using info@skylinkairlines.ng
 - styles.css and favicon.svg: shared site assets
 - skylink-airlines.html: redirects old links to index.html
 
@@ -29,8 +29,9 @@ trigger the existing auto-deployment; the deployment history in hPanel
 shows the result.
 
 Before treating the site as final public information
-- Replace `[Official contact email to be added]` in contact.html with a real
-  address and update the footer contact text on all three pages.
+- Confirm the Hostinger Email DNS setup and test sending and receiving at
+  info@skylinkairlines.ng before relying on it for enquiries. Remove the
+  temporary email-delivery note from contact.html once it works.
 - Replace development-stage text once approved routes, booking links,
   operations and company details are available. Do not publish invented
   operational claims.
